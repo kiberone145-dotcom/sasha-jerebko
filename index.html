@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для моей любимой мамы ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #fff0f3;
+    color: #8b1538;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 20px;
+    background: #ffccd5;
+    font-size: 20px;
+    color: #a4133c;
+}
+
+.hero {
+    min-height: 90vh;
+    padding: 70px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff0f3, #ffb3c6);
+}
+
+.heart {
+    font-size: 80px;
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 65px);
+    margin: 20px 0;
+    color: #c9184a;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 10px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 35px;
+    background: #c9184a;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px #c9184a44;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #a4133c;
+}
+
+section {
+    padding: 65px 20px;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #c9184a;
+}
+
+.card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px #c9184a22;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.interests {
+    background: #ffe5ec;
+}
+
+.interest-card {
+    display: inline-block;
+    width: 260px;
+    margin: 15px;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    font-size: 20px;
+    box-shadow: 0 5px 15px #c9184a22;
+}
+
+.interest-card span {
+    display: block;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#letter {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s;
+}
+
+footer {
+    padding: 35px;
+    background: #c9184a;
+    color: white;
+    font-size: 20px;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff4d6d;
+    font-size: 25px;
+    pointer-events: none;
+    animation: float 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    ❤️ Самой любимой мамочке ❤️
+</header>
+
+<div class="hero">
+    <div class="heart">❤️</div>
+
+    <h1>С Днём матери,<br>мамочка Анна!</h1>
+
+    <p>Ты — самое дорогое, что есть в моей жизни.</p>
+    <p>Этот маленький сайт создан с огромной любовью!</p>
+
+    <button onclick="showLetter()">
+        Открыть моё поздравление 💌
+    </button>
+
+    <div id="letter" class="card">
+        <h2>Моя любимая мамочка!</h2>
+
+        С Днём матери! 🌷
+
+        <br>
+
+        Спасибо тебе за твою любовь, заботу,
+        доброту и за то, что ты всегда рядом.
+
+        <br>
+
+        Ты умеешь создавать уют, готовить самые
+        вкусные блюда и делать красоту своими руками.
+
+        <br>
+
+        Я очень горжусь тобой и хочу, чтобы ты
+        всегда была счастливой!
+
+        <br>
+
+        <strong>
+            Я тебя очень-очень люблю!
+            <br>
+            Твоя доченька Саша ❤️
+        </strong>
+    </div>
+</div>
+
+<section>
+    <h2>Ты — моё счастье ❤️</h2>
+
+    <div class="card">
+        Мамочка, ты делаешь каждый мой день
+        теплее и радостнее.
+
+        <br>
+
+        Твоя улыбка для меня дороже всего на свете.
+
+        <br>
+
+        Я желаю тебе здоровья, счастья,
+        исполнения всех желаний и побольше
+        поводов для улыбок!
+
+        <br>
+
+        Пусть каждый день будет наполнен
+        любовью, нежностью и радостью.
+    </div>
+</section>
+
+<section class="interests">
+    <h2>Ты умеешь создавать красоту 🌸</h2>
+
+    <div class="interest-card">
+        <span>🍰</span>
+        <strong>Самая лучшая повариха</strong>
+        <p>Твои блюда — самые вкусные!</p>
+    </div>
+
+    <div class="interest-card">
+        <span>💅</span>
+        <strong>Мастер красоты</strong>
+        <p>Ты создаёшь красоту своими руками.</p>
+    </div>
+
+    <div class="interest-card">
+        <span>❤️</span>
+        <strong>Самая лучшая мама</strong>
+        <p>Для меня ты самая особенная!</p>
+    </div>
+</section>
+
+<section>
+    <h2>Моё обещание тебе 💌</h2>
+
+    <div class="card">
+        Я буду стараться чаще тебя радовать,
+        помогать тебе и дарить свою любовь.
+
+        <br>
+
+        А сегодня я хочу просто сказать:
+
+        <br>
+
+        <strong>
+            Спасибо, что ты моя мама!
+            <br>
+            Я тебя очень люблю!
+        </strong>
+    </div>
+</section>
+
+<footer>
+    С любовью, твоя дочь Саша ❤️
+    <br>
+    С Днём матери, мамочка!
+</footer>
+
+<script>
+function showLetter() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+// Летающие сердечки
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.textContent = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 700);
+</script>
+
+</body>
+</html>
